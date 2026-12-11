@@ -35,6 +35,13 @@ Figure -02 HALF Subtractor
 
 **Truthtable**
 
+<img width="424" height="249" alt="image" src="https://github.com/user-attachments/assets/d393bb9e-9e9e-4c9c-a2a8-397221fa9958" />
+
+**HALF SUBTRACTOR**
+
+
+
+
 **Procedure**
 
 1.	Type the program in Quartus software.
@@ -49,13 +56,53 @@ Figure -02 HALF Subtractor
 
 
 **Program:**
-
+```
 /* Program to design a half adder and full adder circuit and verify its truth table in quartus using Verilog programming.
 
-Developed by: RegisterNumber:*/
+Developed by:NAVEEN M RegisterNumber:212225230197*/
+```
+**HALF ADDER**
+```
+module half_adder(sum, carry, a, b);
+  output sum;
+  output carry;
+  input a;
+  input b;
+  assign sum = a ^ b;
+  assign carry = a & b;
+endmodule
+```
 
-**RTL Schematic**
+**HALF SUBTRACTOR**
+```
+module half_subtractor(diff, borrow, a, b);
+  output diff;
+  output borrow;
+  input a;
+  input b;
+  assign diff = a ^ b;
+  assign borrow = ~a & b;
+endmodule
+```
 
-**Output/TIMING Waveform**
+**RTL Schematic Half Adder**
+
+<img width="1136" height="690" alt="image" src="https://github.com/user-attachments/assets/6528cc92-25f4-45f0-8782-dc5bb0661b0d" />
+
+**Half Subtractor**
+
+<img width="1921" height="1201" alt="image" src="https://github.com/user-attachments/assets/4f1be2c7-18f5-49a4-9a5d-ad3ce83bd377" />
+
+
+**Output/TIMING Waveform Half Adder**
+
+<img width="1921" height="1201" alt="image" src="https://github.com/user-attachments/assets/82888d42-b671-46e4-ac42-a4ea8af5292f" />
+
+**Half Subtractor**
+
+<img width="1921" height="1199" alt="image" src="https://github.com/user-attachments/assets/bad7b2f1-5400-4b61-b979-e6cc74385605" />
+
 
 **Result:**
+
+Thus the Half Adder and Half Subtractor are studied and the truth tables are verified
